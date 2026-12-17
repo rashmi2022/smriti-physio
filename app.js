@@ -56,7 +56,7 @@
     const v = derived[el.dataset.cfg];
     if (v !== undefined && v !== "") el.textContent = v;
   });
-  document.title = `${cfg.shortName || cfg.name} - Physiotherapy${cfg.city && cfg.city !== "Your City" ? ` in ${cfg.city}` : ""}`;
+  // The page <title> is set in index.html (written for search engines), so it is not overwritten here.
 
   const defaultWa = `Hi ${cfg.shortName || ""}, I'd like to book a physiotherapy appointment.`;
   $$('[data-link="wa"]').forEach((a) => (a.href = waLink(a.dataset.waText || defaultWa)));

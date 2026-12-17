@@ -19,7 +19,7 @@ Open **`config.js`** and change everything marked `← CHANGE`:
 Also:
 
 - **Photo:** save a portrait as `assets/physio.jpg`. It replaces the illustration in the hero and the "S" in the About section automatically.
-- **Reviews:** the eight reviews in `index.html` (search for `TEMPLATE REVIEWS`) are **samples**. Replace them with real patient reviews (with their permission) before launch. Under India's Consumer Protection Act, 2019, made-up reviews count as misleading advertising.
+- **Reviews:** add real patient reviews (with their permission) to `reviews.json`. Never add made-up or sample reviews: under India's Consumer Protection Act, 2019, they count as misleading advertising.
 - **Bio:** edit the About text in `index.html` (search for `replace with your own bio`).
 
 To preview locally, run `python3 -m http.server` in this folder and open http://localhost:8000.
