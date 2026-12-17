@@ -220,6 +220,13 @@
     })
   );
 
+  // Coming from a treatment page (/?concern=Back%20pain#book): preselect that concern
+  const wantedConcern = new URLSearchParams(location.search).get("concern");
+  if (wantedConcern) {
+    const opt = [...concernSel.options].find((o) => o.value === wantedConcern);
+    if (opt) concernSel.value = opt.value;
+  }
+
   function localSlots() {
     const out = {};
     const start = todayISO();
@@ -758,8 +765,23 @@
     }
   }
 
-  loadReviewFile();
+  // Reviews and web fonts load after the page opens and change the height of the
+  // sections above the booking form. When the page was opened straight at #book
+  // (e.g. from a treatment page), re-align it once those have settled, unless the
+  // visitor has already started scrolling.
+  let userScrolled = false;
+  ["wheel", "touchmove", "keydown"].forEach((ev) =>
+    window.addEventListener(ev, () => (userScrolled = true), { once: true, passive: true })
+  );
+  const keepBookInView = () => {
+    if (location.hash === "#book" && !userScrolled) $("#book").scrollIntoView({ behavior: "instant" });
+  };
+  const reviewsReady = loadReviewFile();
   loadReviews();
+  if (location.hash === "#book") {
+    Promise.all([reviewsReady, document.fonts ? document.fonts.ready : null]).then(keepBookInView);
+    window.addEventListener("load", keepBookInView, { once: true });
+  }
 
   refreshSlots(false);
 })();

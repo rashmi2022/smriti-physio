@@ -56,13 +56,13 @@
         }],
         "medicalSpecialty": "Musculoskeletal",
         "availableService": [
-          { "@type": "MedicalTherapy", "name": "Physiotherapy consultation and assessment" },
-          { "@type": "MedicalTherapy", "name": "Back pain treatment" },
-          { "@type": "MedicalTherapy", "name": "Neck pain and posture correction" },
-          { "@type": "MedicalTherapy", "name": "Knee pain treatment" },
-          { "@type": "MedicalTherapy", "name": "ACL injury and reconstruction rehabilitation" },
+          { "@type": "MedicalTherapy", "name": "Physiotherapy consultation and assessment", "url": "https://smritiphysio.in/online-physiotherapy/" },
+          { "@type": "MedicalTherapy", "name": "Back pain treatment", "url": "https://smritiphysio.in/back-pain-physiotherapy/" },
+          { "@type": "MedicalTherapy", "name": "Neck pain and posture correction", "url": "https://smritiphysio.in/neck-pain-posture/" },
+          { "@type": "MedicalTherapy", "name": "Knee pain treatment", "url": "https://smritiphysio.in/knee-pain-treatment/" },
+          { "@type": "MedicalTherapy", "name": "ACL injury and reconstruction rehabilitation", "url": "https://smritiphysio.in/acl-rehabilitation/" },
           { "@type": "MedicalTherapy", "name": "Mobility, strength and conditioning" },
-          { "@type": "MedicalTherapy", "name": "Geriatric rehabilitation" }
+          { "@type": "MedicalTherapy", "name": "Geriatric rehabilitation", "url": "https://smritiphysio.in/geriatric-physiotherapy/" }
         ],
         "employee": {
           "@type": "Person",
@@ -187,35 +187,50 @@
             <div class="card__icon"><svg viewBox="0 0 24 24"><path d="M9 3h6M12 3v4"/><circle cx="12" cy="12" r="5"/><path d="M12 10v2l1.5 1.5"/><path d="M5 21c1.5-2 4-3 7-3s5.5 1 7 3"/></svg></div>
             <h3>Consultation &amp; assessment</h3>
             <p>A full one-to-one assessment: your history, how you move, and what is driving the pain. You leave with a diagnosis and a clear plan.</p>
-            <button class="card__link" data-book="Consultation & assessment">Book this <span>→</span></button>
+            <div class="card__actions">
+              <button class="card__link" data-book="Consultation & assessment">Book this <span>→</span></button>
+              <a class="card__more" href="/online-physiotherapy/">How online sessions work</a>
+            </div>
           </article>
 
           <article class="card reveal">
             <div class="card__icon"><svg viewBox="0 0 24 24"><rect x="9" y="2.5" width="6" height="3.2" rx="1.4"/><rect x="8.6" y="7.2" width="6.8" height="3.2" rx="1.4"/><rect x="8.2" y="11.9" width="7.6" height="3.2" rx="1.4"/><rect x="7.8" y="16.6" width="8.4" height="3.4" rx="1.5"/></svg></div>
             <h3>Back pain treatment</h3>
             <p>For recurring, posture-related or lifting-related lower-back pain. Mobility, core strengthening and posture correction you can keep doing at home.</p>
-            <button class="card__link" data-book="Back pain">Book this <span>→</span></button>
+            <div class="card__actions">
+              <button class="card__link" data-book="Back pain">Book this <span>→</span></button>
+              <a class="card__more" href="/back-pain-physiotherapy/">About back pain treatment</a>
+            </div>
           </article>
 
           <article class="card reveal">
             <div class="card__icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="5.5" r="3"/><path d="M12 8.5v5"/><path d="M6 21c0-4 2.5-7.5 6-7.5s6 3.5 6 7.5"/><path d="M9 11l-2-1M15 11l2-1"/></svg></div>
             <h3>Neck pain &amp; posture</h3>
             <p>Relief for stiff necks, tension headaches and "tech neck" from long desk or phone hours, through posture retraining, and strengthening.</p>
-            <button class="card__link" data-book="Neck pain & posture">Book this <span>→</span></button>
+            <div class="card__actions">
+              <button class="card__link" data-book="Neck pain & posture">Book this <span>→</span></button>
+              <a class="card__more" href="/neck-pain-posture/">About neck pain treatment</a>
+            </div>
           </article>
 
           <article class="card reveal">
             <div class="card__icon"><svg viewBox="0 0 24 24"><path d="M10 2v8.5c0 1.2.6 2.2 1.6 2.8"/><path d="M14 22v-7.2c0-.9-.4-1.7-1.1-2.2"/><circle cx="12.3" cy="13" r="2.6"/><path d="M8 22h8"/></svg></div>
             <h3>Knee pain</h3>
             <p>For overuse or old injuries, arthritis. Progressive strengthening and load management. </p>
-            <button class="card__link" data-book="Knee pain & mobility">Book this <span>→</span></button>
+            <div class="card__actions">
+              <button class="card__link" data-book="Knee pain & mobility">Book this <span>→</span></button>
+              <a class="card__more" href="/knee-pain-treatment/">About knee pain treatment</a>
+            </div>
           </article>
 
           <article class="card reveal">
             <div class="card__icon"><svg viewBox="0 0 24 24"><path d="M4 20l5-5M9 15l2-6 5-5"/><circle cx="17.5" cy="4.5" r="1.8"/><path d="M11 9l5 3 3 5"/><path d="M3 12h3M18 21v-3"/></svg></div>
             <h3>ACL injury &amp; reconstruction rehab</h3>
             <p>Structured rehab before or after ACL surgery, milestone by milestone, to rebuild strength, stability and the confidence to get back to sport.</p>
-            <button class="card__link" data-book="ACL rehabilitation">Book this <span>→</span></button>
+            <div class="card__actions">
+              <button class="card__link" data-book="ACL rehabilitation">Book this <span>→</span></button>
+              <a class="card__more" href="/acl-rehabilitation/">About ACL rehab</a>
+            </div>
           </article>
 
           <article class="card reveal">
@@ -229,7 +244,10 @@
             <div class="card__icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="3"/><path d="M12 8v5l3 3"/><path d="M8 21c.5-3.5 2-6 4-6s3.5 2.5 4 6"/><path d="M7 12l-2 3M17 12l2 3"/></svg></div>
             <h3>Geriatric rehabilitation</h3>
             <p>Personalised support for older adults to improve strength, balance and mobility, helping maintain independence and confidence in everyday activities.</p>
-            <button class="card__link" data-book="Geriatric rehabilitation">Book this <span>→</span></button>
+            <div class="card__actions">
+              <button class="card__link" data-book="Geriatric rehabilitation">Book this <span>→</span></button>
+              <a class="card__more" href="/geriatric-physiotherapy/">About elderly physiotherapy</a>
+            </div>
           </article>
         </div>
       </div>
@@ -612,6 +630,15 @@
         <a href="#reviews">Reviews</a>
         <a href="#book">Book</a>
         <a href="#contact">Contact</a>
+      </nav>
+      <nav class="footer__treat" aria-label="Treatments">
+        <strong>Treatments</strong>
+        <a href="/back-pain-physiotherapy/">Back pain</a>
+        <a href="/neck-pain-posture/">Neck pain &amp; posture</a>
+        <a href="/knee-pain-treatment/">Knee pain</a>
+        <a href="/acl-rehabilitation/">ACL rehabilitation</a>
+        <a href="/geriatric-physiotherapy/">Geriatric rehabilitation</a>
+        <a href="/online-physiotherapy/">Online physiotherapy</a>
       </nav>
       <p class="footer__legal">© <span id="year">2026</span> <span data-cfg="name">Dr. Smriti (PT)</span>. Information on this site is general and not a substitute for an in-person assessment.</p>
     </div>
